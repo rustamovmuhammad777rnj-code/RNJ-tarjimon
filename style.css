@@ -1,0 +1,145 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f4f7fe;
+    color: #2b3674;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.container {
+    width: 100%;
+    max-width: 800px;
+    text-align: center;
+}
+
+h1 {
+    font-size: 2.2rem;
+    margin-bottom: 8px;
+    color: #1b2559;
+}
+
+.subtitle {
+    color: #a3edcc;
+    color: #707ebe;
+    margin-bottom: 25px;
+}
+
+.translator-box {
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 16px;
+    box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.05);
+}
+
+.control-panel {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+select {
+    padding: 12px 16px;
+    border: 1px solid #e0e5f2;
+    border-radius: 10px;
+    font-size: 1rem;
+    outline: none;
+    background: #f8fafc;
+    cursor: pointer;
+    width: 42%;
+}
+
+#swapBtn {
+    background: #f4f7fe;
+    border: 1px solid #e0e5f2;
+    border-radius: 50%;
+    width: 42px;
+    height: 42px;
+    font-size: 1.2rem;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+#swapBtn:hover {
+    background: #e2e8f0;
+}
+
+.text-areas {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+@media (max-width: 600px) {
+    .text-areas {
+        flex-direction: column;
+    }
+}
+
+.input-group {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+textarea {
+    width: 100%;
+    height: 180px;
+    padding: 15px;
+    border: 1px solid #e0e5f2;
+    border-radius: 12px;
+    resize: none;
+    font-size: 1rem;
+    outline: none;
+    background: #f8fafc;
+}
+
+textarea:focus {
+    border-color: #4318ff;
+    background: #fff;
+}
+
+.tools {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 8px;
+}
+
+.tools button {
+    background: none;
+    border: none;
+    color: #707ebe;
+    cursor: pointer;
+    font-size: 0.85rem;
+}
+
+.tools button:hover {
+    color: #4318ff;
+}
+
+#translateBtn {
+    width: 100%;
+    padding: 14px;
+    background: #4318ff;
+    color: white;
+    border: none;
+    border-radius: 12px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+#translateBtn:hover {
+    background: #3311cc;
+}

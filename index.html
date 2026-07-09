@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RNJ Online Tarjimon | Tez va Aniq Tarjima</title>
+    <meta name="description" content="RNJ Online Tarjimon - O'zbek, Ingliz, Rus va boshqa tillar o'rtasida bepul va tezkor onlayn tarjima xizmati.">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>RNJ Online Tarjimon</h1>
+        <p class="subtitle">Matnni kiriting va bir zumda tarjima qiling</p>
+
+        <div class="translator-box">
+            <div class="control-panel">
+                <select id="fromLanguage">
+                    <option value="uz">O'zbek tili</option>
+                    <option value="en" selected>Ingliz tili</option>
+                    <option value="ru">Rus tili</option>
+                    <option value="tr">Turk tili</option>
+                    <option value="es">Ispan tili</option>
+                </select>
+
+                <button id="swapBtn" title="Tillarni almashtirish">⇄</button>
+
+                <select id="toLanguage">
+                    <option value="uz" selected>O'zbek tili</option>
+                    <option value="en">Ingliz tili</option>
+                    <option value="ru">Rus tili</option>
+                    <option value="tr">Turk tili</option>
+                    <option value="es">Ispan tili</option>
+                </select>
+            </div>
+
+            <div class="text-areas">
+                <div class="input-group">
+                    <textarea id="inputText" placeholder="Tarjima qilinadigan matnni kiriting..."></textarea>
+                    <div class="tools">
+                        <button id="clearBtn">Tozalash</button>
+                    </div>
+                </div>
+
+                <div class="input-group">
+                    <textarea id="outputText" placeholder="Tarjima bu yerda chiqadi..." readonly></textarea>
+                    <div class="tools">
+                        <button id="copyBtn">Nusxalash</button>
+                    </div>
+                </div>
+            </div>
+
+            <button id="translateBtn">Tarjima qilish</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
